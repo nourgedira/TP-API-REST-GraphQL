@@ -1,0 +1,20 @@
+[
+  {
+    "id": "4e969405-9f41-4197-80ea-f40974e56eaa",
+    "name": "nour",
+    "email": "nour@gmail.com",
+    "password": "123"
+  },
+  {
+    "id": "86f1972b-c06a-43d7-9199-05aaf56eae95",
+    "name": "nour",
+    "email": "nour@polytechncien.com",
+    "password": "123456"
+  },
+  {
+    "id": "67275f0a-65d6-4d33-80e5-12df5421250a",
+    "name": "nour",
+    "email": "nour@polytechnicien.com",
+    "password": "nour123"
+  }
+]
